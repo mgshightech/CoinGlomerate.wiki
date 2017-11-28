@@ -8,25 +8,25 @@ Regarding cryptocurrencies, this expression can be used to help us to make decis
 
 If, however, we assume a non-competitive world with an effectively infinite number of available nodes, then two separate cryptocurrency networks become friends even if they offer the same versatility because combining two N^2SI networks into one raises the total N^2 Value of the networks.  
 
-example divided networks:
-7^2 * 8
-5^2 * 8
-total value: 592
+example divided networks: <br />
+7^2 * 8 <br />
+5^2 * 8 <br />
+total value: 592 
 
-combined networks:
-12^2 * 8 
+combined networks: <br />
+12^2 * 8  <br />
 total value: 1152
 
 If alt coins assume themselves to be caught underneath a competition canopy (or glass ceiling in other words) and competing for customers in an environment of limited scale, then the above example doesn't hold, but if alt coins believe that they could break through the canopy into an effectively unlimited world by convincing the world of their potency, then the above example would effectively hold, and two currencies joining together could both be valued at approximately double .. or ten currencies be valued at approximately ten times their original value. If alt coins are sporting different services, then we expect the value of combined networks to rise in either case because of the rise in versatility. 
 
-separate single dominant:
-7^2 * 8 
-1^2 * 8  
+separate single dominant: <br />
+7^2 * 8 <br />
+1^2 * 8   <br />
 total: 400
  
-combined, less dominant  , but sharing versatility as well
-6^2 * 16
-2^2 * 16
+combined, less dominant  , but sharing versatility as well <br />
+6^2 * 16 <br />
+2^2 * 16 <br />
 total: 640
 
 The numbers shown are dramatic enough to indicate that small amounts of error in these simple models will not be expected to eliminate the fact of mutual advantage. The resulting strategy suggested by these simple maths is for alt coins to combine into teams that share versatility functions until they break the canopies into large user space. At that point, many, or even most alt coins should bond together until the large user space is consumed. At this point, breaking back up into smaller versatility sharing teams may or may not be advisable, depending on additional issues such as bandwidth capacity and nature of competition dynamic.
