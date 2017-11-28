@@ -1,0 +1,2 @@
+# CoinGlomerate Standards Strategy
+
