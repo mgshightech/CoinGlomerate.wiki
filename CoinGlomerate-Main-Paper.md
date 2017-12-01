@@ -68,13 +68,16 @@ A small currency is easy to manipulate.  A group of many small currencies interc
 ### 2.5 Simplicity for Users
 Ditch dozens of wallets for single wallets that do it all, and provide multi-coin full service. This allows the public to get what they want without juggling large numbers of software pieces and backup utilities. It allows multiple networks to agglomerate into one without limiting bandwidth.  It allows complex exchange interactions to occur with minimum effort on the side of the user. 
 
-### 2.6 Bigger, wider scale projects like Alternate Economies
+### 2.6 Quality Control
+Setting up utilities for code quality control could potentially be done just once for multiple coding teams. 
+
+### 2.7 Bigger, wider scale projects like Alternate Economies
 Cryptocurrency teams that mutually conserve coding time and gain extra public trust should be able to spare enough effort to get involved in a bigger world. For example, they could discover the potential of alternate economies such as ADCF (auto-distribution crowd funding).  The potential of alternate forms of economy for the species, which are closer matches to human need, is incalculably magnificent. Attacking issues like this could explode the model of cryptocurrencies and how they relate to humanity. 
 
-### 2.7 Tipping Points
+### 2.8 Tipping Points
 Currencies will tend to grow or shrink based on whether the public believes they are safe and strong locations to be involved. Currency teams will have significant advantages in convincing the public of their merit. 
 
-### 2.8  More Complex Business Models
+### 2.9  More Complex Business Models
 With a single does it all utility, a simple language or api could be built on top of that which enables straight forward automation of complex business logic and models that require and/or relate multiple cryptocurrency services. Such an API could run in processes outside of the utility on the same machine or on a LAN by means of tcp/IP connection to the utility. 
 
 
