@@ -17,7 +17,7 @@ combined networks: <br />
 12^2 * 8  <br />
 total value: 1152
 
-Combined networks with combined talents:
+Combined networks with combined talents: <br />
 12^2 * 16  <br />
 total value: 2304
 
