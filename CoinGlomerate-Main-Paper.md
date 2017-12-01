@@ -74,6 +74,9 @@ Cryptocurrency teams that mutually conserve coding time and gain extra public tr
 ### 2.7 Tipping Points
 Currencies will tend to grow or shrink based on whether the public believes they are safe and strong locations to be involved. Currency teams will have significant advantages in convincing the public of their merit. 
 
+### 2.8  More Complex Business Models
+With a single does it all utility, a simple language or api could be built on top of that which enables straight forward automation of complex business logic and models that require and/or relate multiple cryptocurrency services. Such an API could run in processes outside of the utility on the same machine or on a LAN by means of tcp/IP connection to the utility. 
+
 
 
 
