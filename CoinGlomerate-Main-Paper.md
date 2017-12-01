@@ -90,14 +90,16 @@ We believe that the best way to design systems of standards is to begin with a s
 
 ## 4. Current Condition
 ### 4.1 general 
-There is a number of alt coin groups attempting to build sets of chain such as Ardor, AChain and more. Most of these groups are failing to make a goal out of retaining the creativity of large numbers of alt coin developer teams. It appears that javascript is the best language to develop a multi-coin utility in as it enables single development for both desktop and smart phones. Byteball has successfully constructed just such a wallet. 
+There is a number of alt coin groups attempting to build sets of chain such as Ardor, AChain and more. Most of these groups are failing to make a goal out of retaining the creativity of large numbers of alt coin developer teams. It appears that javascript is the best language to develop a multi-coin utility in as it enables single development for both desktop and smart phones. Byteball has successfully constructed just such a wallet.  
+
+There should be no need to construct such a utility using low level languages because
 
 Jaxx, Exodus, Uberpay, Blockchains.my Eidoo, coinpayments, cryptonator, Indie Square, and Coinomi wallets are closed source.  Without getting them to open source condition, they are not of interest. 
 
 Lykke tokenly pockets and Agama are open source. 
 
 ### 4.2 Komodo and Agama Wallet
-Early investigation shows that the Agama Wallet is built on javascript for "supernet", which should enable multi-platform use. However, that wallet is not initially claiming function for cell phones. 
+Early investigation shows that the Agama Wallet is built on javascript for "supernet", which should enable multi-platform use. However, that wallet is not initially claiming function for smart phones. 
 
 ### 4.3 Lykke wallet
 Lykke wallet is open source and sports the lykke exchange which operates based on colored coins. 
